@@ -1,0 +1,10 @@
+category,seed,train,val,test_good,test_defect
+tile,0,184,46,33,84
+tile,1,184,46,33,84
+tile,2,184,46,33,84
+toothbrush,0,48,12,12,30
+toothbrush,1,48,12,12,30
+toothbrush,2,48,12,12,30
+transistor,0,170,43,60,40
+transistor,1,170,43,60,40
+transistor,2,170,43,60,40

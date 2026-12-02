@@ -1,0 +1,6 @@
+{
+  "backbone": "resnet18",
+  "layers": "mid+deep",
+  "size": 232,
+  "coreset": 0.02
+}
